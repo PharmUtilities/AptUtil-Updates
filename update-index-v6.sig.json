@@ -1,12 +1,12 @@
 {
   "schema": "aptutil-detached-signature-1",
   "role": "index",
-  "signed_sha256": "e71f7166a3a81f91abbd5cd310a8aa4eac154523a790b7587f768e961c6be621",
+  "signed_sha256": "fef5190d055f130b90409a53e0f8a68739cec63bde0d2b6ca2a111f34c5d68dc",
   "signatures": [
     {
       "key_id": "316550e09364599d939e271b28c825a47fb2c58c3cd714558b6468f64a3b02cf",
       "algorithm": "RS256",
-      "value": "W5XWc-zFQZgwotk2STkzupjKMRKTmMk6utAzGH7Ble1aQy0_TaMEvVTD5WgQoBAid6ToDCPGEMqqO2TJWezOrkNclzc1mynZdSsAu_x8_OZh0nL7l9SyYZ8BcEe3-OV1PiMv9V_4Ktxo7eg8U2dokBMjsXo8AxZuPhYHGnt0A7knUyb24YLW8zPFHaZqFQ7CjzTlrIKhnwc-NslDOzaniZB6zZZ26C-CHTZqQa4XJEkImJa-Rulz2mQjG_VgXp3DaG4rWTtPy6c57lfWn0KHHoGQzcV1a01MEVIVcoT5weIeUV6Ccy_BGvGmNkkenT9AqUq2Zpr7jwT1tykx9O7i-o8olYdevZlJPBsz_Xag0kKhAPSbK6ZBruqr3nLyAc0oe1rRXuTbaiPm62he99gEm1_1aWPCsaVjckVmUv1EoA1sYqtkiSLaUerm19pTjvBFXHqGfZxLK6woeFyi7E5pdpGdqSpFQKXOsqdRbgvoGpUQuNFqI-KmvOTiuEXQLeVT"
+      "value": "ftVtRUyfXdGru4wGcHFMfXcKIyV_X71kOjjP3frcCg3CDjmY-OqykmJcMS6fF7K6eSEUnKKNh78iyljLAfvEb1og_WlsDAFl58JAk_6SdGya8XpSoKsSeEdB9q9Xc0VhhPNaxybxrqJqZnaPdJxJpyLgMuGYBjhZnELxqbfA78UTNsyCn3L4gRdYMj04buUtDEK9Sd3YGeSCJpgxDaXY1flgAMtcl7xq6Snwlddbgj2IJpFGrQ0XrWYQcqmZscFW0rsP8TntpdYkimuCF9ouDmwgF-Hdo2aLDc_R_UbyzsOInmiXJcUJESdJUjmTyJ_HLPytuucKv7in8ugoVZd-hIJeTUGFAq66ZLc97uYBcU5jc_xRDU8Hzk2tdy9ATWGzWrLmmF3rR0baPURwknBVDRz7DE2zNgMkgXIrXqBMHjfYUf8kjzS1gWtgllalGyO06650txJbT-9Bw73nYzfbfyzkqu4J8wga36RDJKsbP3xp1Aeb5jv4XskS8wPZ9QfN"
     }
   ]
 }
