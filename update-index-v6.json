@@ -1,12 +1,12 @@
 {
   "schema": "apttil-update-index-6",
-  "sequence": 188,
-  "issued_at": "2026-12-25T13:08:29Z",
-  "expires": "2027-01-01T13:08:29Z",
+  "sequence": 189,
+  "issued_at": "2026-12-25T13:14:02Z",
+  "expires": "2027-01-01T13:14:02Z",
   "channels": {
     "stable": {
-      "version": "1.5.25",
-      "tag": "v1.5.25-candidate.46846396090.1",
+      "version": "1.5.26",
+      "tag": "v1.5.26-candidate.51787963870.1",
       "manifest": "manifest-v6.json",
       "authorization": "release-authorization-v6.json",
       "signature": "release-authorization-v6.sig.json"
