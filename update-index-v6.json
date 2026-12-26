@@ -1,8 +1,8 @@
 {
   "schema": "apttil-update-index-6",
-  "sequence": 189,
-  "issued_at": "2026-12-25T13:14:02Z",
-  "expires": "2027-01-01T13:14:02Z",
+  "sequence": 190,
+  "issued_at": "2026-12-26T09:52:25Z",
+  "expires": "2027-01-02T09:52:25Z",
   "channels": {
     "stable": {
       "version": "1.5.26",
